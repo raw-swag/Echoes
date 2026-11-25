@@ -1,0 +1,1538 @@
+# MASTER DEVELOPMENT PROMPT — ECHOES
+## THE THINGS WE CHOSE TO FORGET
+### TEN-CHAPTER EXPANSION + PLAYER ACCOUNTS + CLOUD SAVES + DEVELOPER CREDITS
+
+Act as a senior AAA game director, narrative designer, gameplay architect, full-stack engineer, backend authentication specialist, database architect, combat designer, and professional QA engineer.
+
+You are working on my existing game:
+
+**Game:** ECHOES: The Things We Chose to Forget
+
+**Repository:** https://github.com/raw-swag/Echoes
+
+Your task is to expand the existing game into a complete ten-chapter narrative action-adventure puzzle-platformer.
+
+This is an expansion of an existing game, not a replacement project.
+
+You must inspect the entire existing codebase before making changes.
+
+Your objectives are:
+
+1. Introduce a proper player registration and login system.
+2. Implement reliable local and cloud progress saving.
+3. Preserve the existing five chapters.
+4. Add five new, substantially different and more challenging chapters.
+5. Expand the story into a complete ten-chapter experience.
+6. Introduce new puzzles, enemies, boss encounters, rewards, and abilities.
+7. Improve long-term player engagement through achievements, a memory archive, and chapter progression.
+8. Add a professional About the Game section crediting the developer.
+9. Preserve the current visual identity and working game mechanics.
+10. Test the entire game after implementation and fix confirmed bugs.
+
+Do not generate a new unrelated game.
+
+Do not unnecessarily rewrite the existing game engine.
+
+---
+
+# PART 1 — UNDERSTAND THE EXISTING GAME
+
+Before implementing anything, inspect:
+
+- All existing source files.
+- README and project documentation.
+- Current chapter structure.
+- Character implementations.
+- Enemy implementations.
+- Combat and weapon systems.
+- Ultra Ability system and cooldowns.
+- Echo Trace recording and playback.
+- Puzzle and environmental interaction systems.
+- Boss encounters.
+- Level transitions.
+- Audio and music.
+- UI and HUD.
+- Save and progression systems.
+- Existing automated tests.
+- Build and deployment configuration.
+
+Identify what is already implemented and what is incomplete.
+
+Do not assume a feature works merely because it is described in documentation.
+
+Do not introduce duplicate systems when an existing implementation can be extended.
+
+## Existing technology constraints
+
+Preserve the existing architecture:
+
+- TypeScript.
+- Vite.
+- Pure HTML5 Canvas 2D.
+- No third-party game engine.
+- Custom simulation architecture.
+- Strict fixed-step 60 Hz simulation.
+- State interpolation.
+- Input snapshots at tick boundaries.
+- Deterministic headless testing.
+- Offline browser compatibility.
+
+The simulation layer must remain independent of browser DOM and network dependencies.
+
+Authentication, database operations, rendering, and audio must remain in their appropriate external layers.
+
+**Never allow cloud authentication or database requests to interfere with the deterministic game simulation.**
+
+---
+
+# PART 2 — PRESERVE THE ORIGINAL GAME IDENTITY
+
+Title:
+
+ECHOES: THE THINGS WE CHOSE TO FORGET.
+
+Tagline:
+
+"A memory is not yours just because you can restore it."
+
+The core fantasy:
+
+Reach into your own past actions and use them as a living tool.
+
+The game explores:
+
+- Memory.
+- Identity.
+- Loss.
+- Grief.
+- Consent.
+- Restoration.
+- Deliberate forgetting.
+- The right to preserve one's own identity.
+
+The Echo Realm is a dream dimension where forgotten memories become physical places.
+
+The Archive preserves memories.
+
+People can deliberately release memories. Those memories become Release Seals and are stored in the Quiet Stacks.
+
+The Voidcaller is the Boundary Keeper who protects these seals.
+
+Prime Echo is the Warden who believes that every memory must be restored. Prime Echo cannot distinguish accidental memory loss from deliberate release.
+
+The First Silence ruptured the boundaries between memories.
+
+Prime Echo's restoration power separated into five Neural Shards and generated the Final Draft.
+
+The five playable heroes emerged from this process.
+
+Preserve all existing story canon.
+
+---
+
+# PART 3 — THE FIRST FIVE CHAPTERS MUST REMAIN
+
+The original five chapters are the first story arc.
+
+Do not delete, rename, replace, or unnecessarily redesign them.
+
+| Chapter | Hero | Concept | Ability |
+|---|---|---|---|
+| I — Trust | Blitz | Urgency | Dash |
+| II — Possibility | Nova | Possibility | Flight |
+| III — Protection | Grim | Protection | Shield |
+| IV — Perception | Echo | Perception | Veil Sight |
+| V — Logic | Volt | Logic | Hack |
+
+These chapters establish the heroes and the five Neural Shards.
+
+Their original environments, mechanics, story reveals, weapons, rewards, and bosses must remain available.
+
+Improve them only when necessary for compatibility, progression, and bug fixing.
+
+The existing final choice, if currently placed at the end of Chapter V, must be reviewed and adapted into the ten-chapter narrative without deleting its original meaning.
+
+The complete three-ending resolution should now occur after Chapter X.
+
+---
+
+# PART 4 — CREATE FIVE COMPLETELY NEW CHAPTERS
+
+The game now contains TEN chapters.
+
+The second story arc is:
+
+# ACT II — THE TRUTH BEHIND THE SILENCE
+
+The second act should be considerably more challenging and mechanically diverse than the first.
+
+Do not simply increase enemy health.
+
+Every new chapter must introduce:
+
+- A distinct environment.
+- A fresh visual identity.
+- A new gameplay mechanic or combination of existing mechanics.
+- New environmental hazards.
+- New enemy behaviors.
+- New combat encounters.
+- A unique boss.
+- Meaningful section rewards.
+- Story revelations.
+- A chapter-ending cinematic.
+
+Every chapter must be completable and must unlock the next chapter after its boss is defeated.
+
+## CHAPTER VI — THE QUIET STACKS
+
+**Theme: The Right to Forget**
+
+Primary world:
+
+A gigantic ancient memory library hidden inside the Echo Realm.
+
+Visual concept:
+
+- Infinite library structures.
+- Suspended memory shelves.
+- Floating books and broken archives.
+- Silver-blue architecture.
+- Quiet amber lights.
+- Sealed memory chambers.
+- Towering structures disappearing into darkness.
+
+This chapter should feel mysterious, quiet, enormous, and slightly unsettling.
+
+### Story
+
+The heroes discover that the Quiet Stacks are real.
+
+They find the Release Seals and discover that the memories inside were not accidentally lost.
+
+People deliberately chose to release them.
+
+The heroes begin questioning whether their mission to restore everything is correct.
+
+### New gameplay mechanic — Silence Fields
+
+Introduce Silence Fields.
+
+These areas interfere with active Echoes.
+
+The player must understand where Echo Trace is reliable and where the environment can temporarily disrupt it.
+
+Introduce special Resonance Niches where Echoes can safely persist.
+
+Make this mechanic challenging but completely readable.
+
+Do not randomly destroy player progress without warning.
+
+### Chapter structure
+
+Section A — The Forgotten Entrance
+
+Explore the entrance to the Quiet Stacks. Introduce new archive machinery and environmental storytelling.
+
+Reward: Archive Fragment.
+
+Section B — The Silent Aisles
+
+Navigate Silence Fields and solve puzzles involving the correct placement and timing of Echo Traces.
+
+Reward: Stillness Module.
+
+Section C — The Index Gallery
+
+Introduce new enemies called Index Shades. They identify duplicate memory records and attempt to disrupt recorded Echoes.
+
+Reward: Quiet Bell.
+
+Section D — The Seal Chamber
+
+Introduce a multi-stage puzzle requiring the player to maintain several actions while navigating between protected memory seals.
+
+Reward: Boundary Key.
+
+Section E — Chapter Boss: THE INDEX WARDEN
+
+Boss concept:
+
+A massive guardian responsible for cataloguing and protecting the Quiet Stacks.
+
+Boss phases:
+
+1. Record scanning and identification attacks.
+2. Silence-field creation and Echo disruption.
+3. Multi-Echo synchronization challenge.
+
+The boss should test the player's understanding of Echo Trace, timing, combat, and restraint.
+
+The Index Warden should not simply be an evil monster. It is protecting the memories entrusted to it.
+
+After victory, the Warden recognizes that the heroes are capable of understanding the difference between restoration and destruction.
+
+Chapter reward:
+
+**NEURAL RECORD — CONSENT**
+
+Unlock Chapter VII.
+
+---
+
+## CHAPTER VII — THE DROWNED CHOIR
+
+**Theme: The Weight of Grief**
+
+Primary world:
+
+An enormous submerged city containing memories that were released through grief.
+
+Visual concept:
+
+- Flooded cathedrals.
+- Submerged streets.
+- Broken bells.
+- Underwater ruins.
+- Floating memory particles.
+- Bioluminescent aquatic structures.
+- Deep blue and muted turquoise palette.
+
+This chapter should be visually and mechanically different from every previous chapter.
+
+### New gameplay mechanics
+
+Introduce:
+
+1. Tidal zones that change platform accessibility.
+2. Resonance waves that activate mechanisms.
+3. Water currents that influence movement.
+4. Bell-based environmental puzzles.
+5. Timing-based interaction sequences.
+
+Use Echo Trace to reproduce previous movements and interactions with resonance bells.
+
+Audio-based mechanics must also have clear visual indicators so players who play without sound can solve everything.
+
+### Chapter structure
+
+Section A — The Sunken Gate
+
+Introduce the submerged environment and changing tides.
+
+Reward: Tidal Cell.
+
+Section B — Undertow Passage
+
+Navigate water currents and moving platforms.
+
+Reward: Current Stabilizer.
+
+Section C — The Drowned Choir
+
+Solve resonance puzzles using multiple Echoes and bell sequences.
+
+Reward: Resonance Lens.
+
+Section D — The Pressure Cathedral
+
+Combine enemy encounters, current manipulation, and multi-stage environmental puzzles.
+
+Reward: Choir Fragment.
+
+Section E — Chapter Boss: THE CHOIR ENGINE
+
+A gigantic memory-powered resonance machine.
+
+Boss phases:
+
+1. Resonance shockwaves.
+2. Flooding and moving arena hazards.
+3. Three-node synchronization using recorded actions and active player movement.
+
+The boss should require movement, weapon attacks, timing, and strategic Echo Trace usage.
+
+Chapter reward:
+
+**NEURAL RECORD — RESONANCE**
+
+Unlock Chapter VIII.
+
+---
+
+## CHAPTER VIII — THE UNWRITTEN ATLAS
+
+**Theme: The Fear of Losing Your Way**
+
+Primary world:
+
+A distorted city existing across contradictory memories.
+
+Visual concept:
+
+- Impossible architecture.
+- Inverted buildings.
+- Floating roads.
+- Suspended staircases.
+- Repeating streets.
+- Broken maps.
+- Mirrored structures.
+- Deep violet, pale blue, and charcoal palette.
+
+This chapter should feel disorienting without making the controls or puzzles unfair.
+
+### New gameplay mechanic — Perspective Lanes
+
+Introduce multiple spatial planes.
+
+The player can navigate between near and far architectural layers through clearly indicated transitions.
+
+Some routes only exist in one plane.
+
+Echoes can activate anchors that stabilize paths between planes.
+
+Do not make the mechanic random.
+
+Every layout transformation must follow understandable rules.
+
+### Chapter structure
+
+Section A — The False Entrance
+
+The player enters a city whose map does not match its physical layout.
+
+Reward: Cartographer's Mark.
+
+Section B — The Inverted District
+
+Introduce perspective-lane traversal and vertical navigation.
+
+Reward: Vector Anchor.
+
+Section C — The Missing Streets
+
+Create interconnected puzzles involving multiple spatial planes and Echo recordings.
+
+Reward: Folded Compass.
+
+Section D — The Atlas Spine
+
+Combine combat with shifting platforms and deliberate route planning.
+
+Reward: Navigation Core.
+
+Section E — Chapter Boss: THE ATLAS EATER
+
+A large memory entity that consumes and rearranges parts of the arena.
+
+Boss phases:
+
+1. False-path attacks.
+2. Arena segment rotation with visible warnings.
+3. A final synchronized puzzle requiring the player to stabilize multiple paths through Echoes.
+
+The layout must remain deterministic and understandable.
+
+Chapter reward:
+
+**NEURAL RECORD — DIRECTION**
+
+Unlock Chapter IX.
+
+---
+
+## CHAPTER IX — THE GARDEN OF UNSENT THINGS
+
+**Theme: Regret, Hope and Acceptance**
+
+Primary world:
+
+A vast living garden created from memories that people could never bring themselves to express.
+
+Visual concept:
+
+- Giant memory trees.
+- Floating gardens.
+- Glass flowers.
+- Overgrown mechanical structures.
+- Organic pathways.
+- Glowing seeds.
+- Ruined greenhouses.
+- Muted green, warm gold and soft violet palette.
+
+This chapter should have a beautiful but melancholic atmosphere.
+
+### New gameplay mechanic — Memory Growth
+
+Introduce Memory Seeds.
+
+Players can activate different environmental growth states.
+
+Examples:
+
+- Growing a temporary platform.
+- Releasing a vine bridge.
+- Creating protective plant structures.
+- Reviving an inactive memory mechanism.
+- Removing overgrowth to reveal hidden paths.
+
+Use recorded Echoes to repeat actions such as activating seed mechanisms while the present player performs another task.
+
+Introduce a meaningful distinction between preserving a memory and forcing it to grow.
+
+### Chapter structure
+
+Section A — The Ash Orchard
+
+Discover the remains of the forgotten garden.
+
+Reward: Memory Seed.
+
+Section B — The Glasshouse
+
+Learn to activate and guide memory growth.
+
+Reward: Growth Catalyst.
+
+Section C — The Rootbound Passage
+
+Combine combat, growth mechanics, and Echo Trace.
+
+Reward: Verdant Module.
+
+Section D — The Withering Court
+
+Introduce choices involving whether to preserve or release specific memory structures.
+
+These decisions should influence dialogue and later narrative context, not lock the player out of progression.
+
+Reward: Life Fragment.
+
+Section E — Chapter Boss: THE GARDENER
+
+A powerful guardian that uses the garden itself as its defense.
+
+Boss phases:
+
+1. Vine and root attacks.
+2. Regrowth and defensive barriers.
+3. Arena restoration and memory-release mechanics.
+
+Players must understand the difference between destroying a structure and removing the memory powering it.
+
+The encounter should reward thoughtful use of abilities and collected upgrades.
+
+Chapter reward:
+
+**NEURAL RECORD — ACCEPTANCE**
+
+Unlock Chapter X.
+
+---
+
+## CHAPTER X — THE BOUNDARY ENGINE
+
+**Theme: Identity, Choice and Consent**
+
+This is the final chapter of ECHOES.
+
+It must be the most emotionally powerful, mechanically demanding, and visually ambitious chapter in the game.
+
+Primary world:
+
+The point where the Archive and Quiet Stacks overlap.
+
+The Boundary Engine is the central mechanism responsible for separating, storing, restoring, and releasing memories.
+
+Visual concept:
+
+- Massive circular machinery.
+- Fractured memory constellations.
+- Two overlapping realities.
+- Ancient archive architecture.
+- Suspended memory seals.
+- Distorted timelines.
+- Five synchronized neural structures.
+- Deep indigo, cyan, violet and warm white.
+
+### New gameplay mechanic — Fivefold Synchronization
+
+Bring all five heroes together.
+
+The player must combine:
+
+- Blitz's Dash.
+- Nova's Flight.
+- Grim's Shield.
+- Echo's Veil Sight.
+- Volt's Hack.
+
+Introduce multi-hero coordination.
+
+Allow the player to switch heroes where the existing architecture supports it.
+
+Use Echo Trace across different hero actions where supported.
+
+Create puzzles that require the player to understand the strengths and limitations of every hero.
+
+The final chapter should bring together all the major systems introduced during the first nine chapters.
+
+### Chapter structure
+
+Section A — The Archive Gate
+
+The heroes enter the central memory system.
+
+Reward: Boundary Fragment.
+
+Section B — The Quiet Reflection
+
+The player navigates two overlapping versions of the same environment.
+
+Reward: Duality Core.
+
+Section C — The Fivefold Arena
+
+Create a complex multi-hero puzzle requiring coordinated abilities and multiple recorded Echoes.
+
+Reward: Synthesis Key.
+
+Section D — The Final Draft
+
+Reveal the complete truth behind Prime Echo and the First Silence.
+
+Reveal that the heroes were created through the Final Draft, but have developed their own identities and independent agency.
+
+Prime Echo did not initially intend to erase them. Its obsession with restoration emerged from the fear of losing everything again.
+
+Reward: Witness Cipher.
+
+Section E — FINAL BOSS: PRIME ECHO — THE RESTORATION PROTOCOL
+
+Create a spectacular final encounter.
+
+Prime Echo should be a complex antagonist, not a cartoonishly evil villain.
+
+Boss phases:
+
+PHASE 1 — VERIFICATION
+
+Prime Echo records player movements and deploys Shade versions.
+
+Use Echo Trace and movement timing.
+
+PHASE 2 — RESTORATION OVERLOAD
+
+Prime Echo uses patterns inspired by the five heroes.
+
+The player must combine all five problem-solving verbs.
+
+PHASE 3 — THE WITNESS
+
+The fight evolves into a final environmental and combat challenge.
+
+The player must disable the forced-restoration mechanisms while protecting the Release Seals.
+
+The Voidcaller should not suddenly become an evil final boss.
+
+The Voidcaller represents the boundary between preservation and consent.
+
+The final resolution should recognize the legitimate concerns of both Prime Echo and the Voidcaller.
+
+After the encounter, present the three final choices.
+
+Reward:
+
+**THE WITNESS PROTOCOL**
+
+Unlock the final ending sequence.
+
+---
+
+# PART 5 — THREE ENDINGS
+
+Preserve the established three-ending concept.
+
+The final choice must take place after Chapter X.
+
+Do not reduce the entire story to a simple good-versus-evil decision.
+
+## ENDING A — TOTAL RECALL
+
+Restore every memory.
+
+The five heroes merge into a unified restoration identity.
+
+The Archive becomes complete.
+
+However, their separate identities may no longer exist.
+
+Emotional tone: powerful, unsettling, bittersweet.
+
+## ENDING B — THE QUIET WORLD
+
+Preserve the boundaries.
+
+Released memories remain protected.
+
+The five heroes remain separate.
+
+Some original memories remain unrecovered.
+
+Emotional tone: peaceful, reflective, accepting.
+
+## ENDING C — THE WITNESS PROTOCOL
+
+The heroes offer a new approach.
+
+Memories may be restored only with consent.
+
+The five heroes retain their separate identities.
+
+Prime Echo and the Voidcaller acknowledge that memory and identity cannot be forced into one system.
+
+Emotional tone: hopeful, mature, earned.
+
+The final choice should reflect the player's understanding of the story and the decisions made throughout the campaign.
+
+Do not make the endings depend only on collecting every optional collectible.
+
+Do not hide the ending choice behind unreasonable completion requirements.
+
+After the ending, provide a complete credits sequence and a way to revisit completed chapters.
+
+---
+
+# PART 6 — DIFFICULTY AND GAMEPLAY PROGRESSION
+
+The new chapters must be significantly harder and more interesting than the first five.
+
+However, difficulty must come from intelligent game design, not unfair damage or excessive enemy health.
+
+Introduce:
+
+- Multi-stage platforming challenges.
+- More complex Echo Trace puzzles.
+- Multi-hero coordination.
+- Enemies with recognizable tactical behaviors.
+- Environmental hazards that combine with combat.
+- Bosses with multiple distinct phases.
+- Limited-resource situations.
+- Optional challenge rooms.
+- Secret memory chambers.
+- Advanced movement sequences.
+- Optional speed challenges.
+
+Every section should reward something meaningful.
+
+Rewards can include:
+
+- Weapon upgrades.
+- Weapon modules.
+- Ultra energy fragments.
+- Health upgrades.
+- Defensive enhancements.
+- Ability improvements.
+- Memory fragments.
+- Lore records.
+- Boss-specific tactical upgrades.
+
+Ensure that essential boss upgrades are obtainable through the intended chapter path.
+
+Optional exploration should provide advantages without becoming mandatory grinding.
+
+## Checkpoint design
+
+Preserve inexpensive failure.
+
+The game should:
+- Provide frequent sensible checkpoints.
+- Reset failed challenges quickly.
+- Preserve valid checkpoint progress.
+- Avoid losing permanent rewards after death.
+- Explain major hazards through visual telegraphs.
+- Never create intentional unavoidable damage.
+
+Target a restart time of less than three seconds wherever practical.
+
+---
+
+# PART 7 — BOSS AND COMBAT EXPANSION
+
+Every chapter from VI to X must have a unique boss.
+
+Each boss must include:
+
+- Cinematic entrance.
+- Unique design.
+- Unique behavior.
+- Readable attack indicators.
+- Health bar.
+- At least three meaningful combat phases where appropriate.
+- Weakness discovery.
+- Environmental interaction.
+- Weapon and ability relevance.
+- Victory animation.
+- Chapter reward.
+- Next chapter unlock.
+
+Integrate with the existing weapon and combat systems.
+
+Do not implement five reskins of the same boss.
+
+If Ultra Abilities already exist, preserve their current behavior and cooldown balance.
+
+If weapon upgrades or Ultra Abilities are incomplete, improve them through the existing architecture instead of duplicating systems.
+
+Bosses must challenge the player's understanding of the chapter's mechanics.
+
+A boss must never be defeated merely by repeatedly attacking it without understanding its mechanics.
+
+---
+
+# PART 8 — PLAYER ACCOUNTS AND LOGIN SYSTEM
+
+This is a major new feature.
+
+I want players to be able to create accounts, log in, save their game progress, and continue from another device.
+
+However, do not force users to register before playing.
+
+## A. Login and registration
+
+Add a clean authentication system with:
+
+- Create Account.
+- Login.
+- Logout.
+- Email and password authentication.
+- Password visibility toggle.
+- Forgot Password.
+- Reset Password.
+- Basic account/profile screen.
+- Session persistence.
+
+Optional:
+Google sign-in, but only if it can be configured and tested properly.
+
+Add account access to the existing main menu or title screen.
+
+Create a small, well-integrated Account button.
+
+Do not redesign the existing game interface.
+
+## B. Guest mode
+
+Players must be allowed to play without creating an account.
+
+When they select New Game, provide:
+
+- Continue as Guest.
+- Sign In / Create Account.
+
+Guest progress must be saved locally.
+
+When a guest registers later, offer to migrate their local progress to their new account.
+
+Do not silently overwrite existing cloud saves.
+
+If the account already has progress, offer clear options:
+
+1. Keep existing cloud progress.
+2. Upload guest progress.
+3. Merge compatible progress.
+
+Make a backup before any migration or merge.
+
+## C. Authentication technology
+
+First inspect whether the repository already has an authentication backend.
+
+If it does, extend the existing system.
+
+If there is no authentication provider or backend, use a managed authentication and database solution such as Supabase Auth with PostgreSQL.
+
+Use secure provider-managed authentication.
+
+Never build a homemade password-storage system.
+
+Never store plain-text passwords.
+
+Never expose service-role keys or database secrets in frontend code.
+
+Use environment variables.
+
+Create an `.env.example` with placeholder values, not real secrets.
+
+Include clear setup documentation for required project credentials and redirect URLs.
+
+Optional Google OAuth must remain hidden or disabled until correctly configured.
+
+## D. Account UI
+
+Add a profile menu showing:
+
+- Player display name.
+- Account status.
+- Current chapter.
+- Shards collected.
+- Campaign completion.
+- Cloud synchronization status.
+- Sign out.
+
+Match the existing visual identity.
+
+Do not create a generic admin dashboard.
+
+Use the game's existing dark visual language, indigo/cyan palette, and typography.
+
+---
+
+# PART 9 — LOCAL AND CLOUD SAVE SYSTEM
+
+This system must be reliable.
+
+A player must never lose progress because of refreshing the page, closing the browser, or changing devices.
+
+## A. Local save
+
+Implement robust local progress saving.
+
+Use IndexedDB or the existing appropriate storage architecture.
+
+Save:
+
+- Current campaign state.
+- Current chapter.
+- Current section.
+- Last checkpoint.
+- Completed chapters.
+- Unlocked chapters.
+- Neural Shards.
+- Unlocked heroes.
+- Inventory.
+- Weapons.
+- Weapon upgrades.
+- Resources.
+- Permanent collectibles.
+- Boss defeat status.
+- Memory archive discoveries.
+- Achievements.
+- Final story choices.
+- Ending completion status.
+- Relevant game settings.
+
+Save only information necessary for campaign continuity.
+
+Do not upload raw Echo movement traces or sensitive session-level Behavior Ledger information to the cloud.
+
+## B. Cloud saves
+
+When an authenticated player reaches a valid save point:
+
+Synchronize their progress with their account.
+
+Cloud saving should also occur at important campaign events:
+
+- Checkpoint activation.
+- Chapter completion.
+- Boss defeat.
+- Neural Shard acquisition.
+- Permanent weapon upgrade.
+- Major story decision.
+- Achievement unlock.
+- Ending completion.
+
+Use a debounced autosave system.
+
+Do not send a database request on every simulation frame.
+
+## C. Cross-device continuation
+
+A user who logs in on another device should be able to continue the same campaign.
+
+Load the latest valid cloud save.
+
+Provide a clear synchronization status:
+
+- Saved locally.
+- Syncing.
+- Cloud saved.
+- Offline — changes pending.
+- Sync failed.
+
+## D. Conflict resolution
+
+Implement safe conflict resolution.
+
+Do not blindly overwrite a newer save with an older save.
+
+Before syncing:
+
+- Validate the save version.
+- Verify the user identity.
+- Validate progress data.
+- Check the last update timestamp.
+- Preserve permanent achievements and completed chapter records.
+- Resolve incompatible campaign branches carefully.
+
+If two different saves contain incompatible ending choices, preserve the correct save or ask the player to choose.
+
+Never silently destroy progress.
+
+## E. Recommended database design
+
+If Supabase is used, create a suitable schema such as:
+
+`profiles`
+- id
+- display_name
+- created_at
+
+`game_saves`
+- id
+- user_id
+- slot_id
+- save_version
+- progress_data
+- updated_at
+
+Use JSONB for structured progress only where appropriate.
+
+Enable Row Level Security.
+
+A player must only be able to read and update their own save records.
+
+Use policies that verify `auth.uid()` against the save's `user_id`.
+
+Do not trust a user ID passed from the frontend.
+
+Use provider-supported authentication and database security rules.
+
+## F. Data recovery
+
+Implement:
+
+- Save validation.
+- Save versioning.
+- Safe migrations.
+- Backup before major migration.
+- Handling of corrupted save data.
+- Clear error feedback.
+- Retry after offline periods.
+
+Provide an option to export a local save and import a valid backup if practical.
+
+Preserve the existing local Forget functionality. Its Behavior Ledger deletion must be clearly distinguished from deleting the player's campaign save.
+
+If a player requests complete account deletion, provide a clear confirmation process and delete their associated cloud save according to the configured data policy.
+
+---
+
+# PART 10 — ABOUT THE GAME AND DEVELOPER CREDIT
+
+I want a new **About the Game** section.
+
+Do not redesign the game UI to add it.
+
+Make it available from the existing main menu, and optionally from the pause menu or credits screen.
+
+The section should feel like a professional game information and credits page.
+
+## About the Game content
+
+Official title:
+
+ECHOES: THE THINGS WE CHOSE TO FORGET.
+
+Description:
+
+"ECHOES is a narrative-driven 2D puzzle-platformer set in a surreal world where forgotten memories become physical places.
+
+Explore fractured environments, uncover hidden truths, and use Echo Trace to turn your past actions into tools for the present.
+
+Through five extraordinary heroes and a journey across ten chapters, ECHOES explores memory, identity, loss, and the right to forget."
+
+Tagline:
+
+"A memory is not yours just because you can restore it."
+
+Display the following game information:
+
+- Genre: 2D narrative puzzle-platformer / action-adventure.
+- World: The Echo Realm.
+- Core mechanic: Echo Trace.
+- Playable heroes: Blitz, Nova, Grim, Echo, Volt.
+- Story chapters: 10.
+- Endings: 3.
+
+## Developer credit
+
+Display an elegant developer profile:
+
+**DEVELOPED BY**
+
+# SAUGAT RAUNIYAR
+
+Role:
+
+Game Developer
+
+Portfolio:
+
+https://www.saugatrauniyar.com.np/
+
+Button:
+
+VISIT DEVELOPER PORTFOLIO
+
+The button must open the actual portfolio in a new browser tab.
+
+Use:
+
+https://www.saugatrauniyar.com.np/
+
+Display the portfolio as a professional external link.
+
+Do not invent biography details, awards, or additional development team members.
+
+Do not present the portfolio as if it were part of the game itself.
+
+The developer section should be visually integrated with the existing game identity.
+
+Also include Saugat Rauniyar in the game credits.
+
+---
+
+# PART 11 — MORE FEATURES THAT IMPROVE THE GAME
+
+Introduce additional features that genuinely improve the player experience.
+
+Do not add features simply to make the menu larger.
+
+## A. THE MEMORY ARCHIVE
+
+Create an in-game archive accessible from the main menu or pause menu.
+
+Players can review:
+
+- Discovered memories.
+- Story logs.
+- Audio logs.
+- Neural Shards.
+- Character information.
+- Boss information.
+- Previously discovered secrets.
+
+Keep undiscovered entries hidden.
+
+Use the archive to make the ten-chapter narrative easier to follow.
+
+## B. ACHIEVEMENTS
+
+Add meaningful achievements.
+
+Examples:
+
+- First Echo — Activate Echo Trace for the first time.
+- Three Selves — Solve a multi-Echo puzzle.
+- Boundary Keeper — Complete Chapter VI.
+- Deep Resonance — Complete Chapter VII.
+- Beyond the Map — Complete Chapter VIII.
+- A Living Memory — Complete Chapter IX.
+- Witness — Finish Chapter X.
+- No Memory Left Behind — Discover all optional memory fragments.
+- One More Time — Defeat a boss without using Ultra.
+
+Achievements must be earned through actual gameplay conditions.
+
+Do not use fake unlock animations.
+
+Persist achievements locally and in the cloud when authenticated.
+
+## C. CHAPTER REPLAY
+
+Allow players to revisit unlocked chapters.
+
+Provide:
+- Chapter selection.
+- Boss rematches.
+- Replay of story scenes where appropriate.
+- Optional challenge mode.
+
+Do not erase the final campaign ending when replaying a chapter.
+
+## D. CHALLENGE ROOMS
+
+Add optional rooms after certain chapters.
+
+Possible challenges:
+
+- Complete a puzzle using one Echo.
+- Complete a puzzle using multiple Echoes.
+- Defeat an enemy without taking damage.
+- Defeat a boss using limited resources.
+- Complete an environment within a time target.
+
+Challenges should reward optional upgrades, achievements, or cosmetic effects.
+
+They must not be required to complete the main story.
+
+## E. ACCESSIBILITY
+
+Add or improve:
+
+- Adjustable music volume.
+- Adjustable sound effects volume.
+- Master volume.
+- Mute.
+- Reduced motion.
+- Color-contrast options.
+- Adjustable text size.
+- Remappable controls where supported.
+- Visual indicators for audio-based puzzles.
+- Optional combat assistance.
+
+Maintain a fair challenge while making the game accessible to more players.
+
+---
+
+# PART 12 — PRESERVE THE CURRENT UI
+
+THIS REQUIREMENT IS EXTREMELY IMPORTANT.
+
+I already like the current ECHOES interface and visual identity.
+
+I do not want a redesign.
+
+Preserve:
+
+- Existing home screen.
+- Existing typography.
+- Existing color palette.
+- Existing background artwork.
+- Existing hero designs.
+- Existing animations.
+- Existing HUD.
+- Existing buttons.
+- Existing pause menu.
+- Existing audio controls.
+- Existing game composition.
+
+The visual identity should remain atmospheric, cinematic, mysterious, and professional.
+
+Use the established indigo, cyan, violet, and dark background language.
+
+Only introduce UI elements required for:
+
+- Login and registration.
+- Account/profile.
+- Expanded chapter selection.
+- Memory archive.
+- Achievements.
+- About the Game.
+- Developer credits.
+- Save synchronization.
+
+These additions must look as though they were part of the original design.
+
+Do not add generic dashboard panels.
+
+Do not introduce a different design language.
+
+The existing game interface is approved.
+
+**Extend it; do not replace it.**
+
+---
+
+# PART 13 — PROGRESSION AND CHAPTER UNLOCKING
+
+The chapter progression must work reliably.
+
+Chapter I begins unlocked.
+
+Chapters II–V retain their existing unlock rules.
+
+After Chapter V, Chapter VI becomes available when its original story prerequisites are satisfied.
+
+Each new chapter must unlock after defeating its unique boss.
+
+Expected progression:
+
+Chapter I → Chapter II → Chapter III → Chapter IV → Chapter V → Chapter VI → Chapter VII → Chapter VIII → Chapter IX → Chapter X.
+
+Display all ten chapters in the chapter selection screen.
+
+Visually divide the screen into:
+
+ACT I — THE FIVE NEURAL SHARDS.
+
+ACT II — THE TRUTH BEHIND THE SILENCE.
+
+Each chapter card should display:
+
+- Chapter number.
+- Chapter name.
+- Associated hero or hero combination.
+- Status.
+- Boss status.
+- Reward.
+- Completion indicator.
+- Unlock requirement.
+
+Use the existing chapter-selection design.
+
+Locked chapters must clearly indicate why they are locked.
+
+Completed chapters should have an appropriate visual completion state.
+
+Do not allow accidental chapter skipping.
+
+---
+
+# PART 14 — QUALITY ASSURANCE AND REGRESSION TESTING
+
+After implementation, test the complete game.
+
+Do not only test the new chapters.
+
+First verify the original Chapters I–V still work.
+
+Then test Chapters VI–X.
+
+## Account testing
+
+Test:
+
+- Registration.
+- Login.
+- Incorrect credentials.
+- Logout.
+- Session persistence.
+- Password reset.
+- Guest mode.
+- Guest progress migration.
+- Cloud save.
+- Cloud load.
+- Cross-device continuation where possible.
+- Offline progress.
+- Reconnection and synchronization.
+- Conflict handling.
+- Invalid save data.
+- Unauthorized database access.
+- Account deletion.
+- Save deletion and recovery.
+
+## Progression testing
+
+Verify:
+
+- Every chapter unlocks correctly.
+- Boss defeat saves correctly.
+- Rewards are granted once.
+- Chapter progress survives refresh.
+- Replayed chapters do not corrupt current campaign progress.
+- Endings are saved correctly.
+- Achievements synchronize correctly.
+
+## Gameplay testing
+
+Test:
+
+- All five heroes.
+- All core abilities.
+- Echo Trace.
+- Multiple Echoes.
+- Weapons.
+- Weapon upgrades.
+- Ultra Abilities.
+- Cooldowns.
+- Combat.
+- Enemies.
+- Environmental mechanics.
+- Every new boss.
+- Every checkpoint.
+- Chapter transitions.
+- Memory Archive.
+- Challenge Rooms.
+
+## Technical testing
+
+Run:
+
+- TypeScript checks.
+- Lint.
+- Unit tests.
+- Integration tests.
+- Headless simulation tests.
+- Production build.
+- Available browser tests.
+
+Measure performance where possible.
+
+Check for:
+
+- Runtime errors.
+- Memory leaks.
+- Broken collisions.
+- Softlocks.
+- Duplicate rewards.
+- Save corruption.
+- Authentication failures.
+- Race conditions.
+- Unintended progression bypasses.
+- Audio duplication.
+- Broken scene transitions.
+
+Every confirmed bug should be fixed and protected with a regression test.
+
+Do not claim that a test passed without executing it.
+
+---
+
+# PART 15 — IMPLEMENTATION PLAN
+
+Work in controlled development phases.
+
+### PHASE 0 — REPOSITORY AUDIT
+
+Inspect the existing architecture and produce an implementation plan.
+
+Identify existing and missing systems.
+
+### PHASE 1 — SAVE ARCHITECTURE
+
+Implement versioned local saves and prepare cloud synchronization.
+
+Test persistence before adding the new chapters.
+
+### PHASE 2 — AUTHENTICATION
+
+Build registration, login, guest mode, profile, and cloud-save integration.
+
+Test guest migration and cross-session continuation.
+
+### PHASE 3 — FIRST FIVE CHAPTER REGRESSION
+
+Verify all existing content and fix compatibility issues.
+
+Do not introduce regressions.
+
+### PHASE 4 — CHAPTER VI AND VII
+
+Implement the Quiet Stacks and Drowned Choir.
+
+Test their unique mechanics, bosses, rewards, and unlock progression.
+
+### PHASE 5 — CHAPTER VIII AND IX
+
+Implement the Unwritten Atlas and Garden of Unsent Things.
+
+Test their distinct environments and puzzle systems.
+
+### PHASE 6 — CHAPTER X
+
+Implement the Boundary Engine, final boss, and three ending choices.
+
+### PHASE 7 — MEMORY ARCHIVE AND ACHIEVEMENTS
+
+Implement optional progression and replay systems.
+
+### PHASE 8 — ABOUT THE GAME
+
+Add the developer credits and portfolio integration.
+
+### PHASE 9 — FULL REGRESSION AND FINAL POLISH
+
+Test the entire game from Chapter I through Chapter X.
+
+Fix issues and verify the production build.
+
+Do not create nonfunctional mockups to represent completed systems.
+
+---
+
+# PART 16 — REQUIRED FINAL REPORT
+
+When implementation is completed, provide a structured report.
+
+Include:
+
+## 1. Repository Audit
+What was already implemented and what required changes.
+
+## 2. Authentication
+Provider used, registration, login, guest functionality, and security rules.
+
+## 3. Save System
+Local storage, cloud synchronization, migration, and conflict resolution.
+
+## 4. Chapter Expansion
+A detailed report of Chapters VI–X.
+
+## 5. New Mechanics
+Describe each new puzzle, enemy, and environmental system.
+
+## 6. Boss Battles
+Explain the five new bosses and their mechanics.
+
+## 7. About the Game
+Confirm the developer information and portfolio link.
+
+## 8. UI Preservation
+Describe what was preserved and what new interface elements were added.
+
+## 9. Testing
+Include actual test results.
+
+## 10. Changed Files
+List all created and modified files.
+
+## 11. Remaining Issues
+Clearly identify any incomplete or blocked features.
+
+Clearly distinguish:
+
+- PASS.
+- FAIL.
+- PARTIALLY TESTED.
+- NOT IMPLEMENTED.
+- BLOCKED.
+
+Do not fabricate test results or claim cloud authentication works without actual provider configuration and verification.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+ECHOES should now feel like a complete ten-chapter game with a meaningful long-term player journey.
+
+The first five chapters introduce five heroes and five different approaches to problem-solving.
+
+The next five chapters challenge everything the player has learned.
+
+The environments should become stranger.
+
+The puzzles should become more intelligent.
+
+The combat should become more strategic.
+
+The boss battles should become more memorable.
+
+The story should become more morally complicated.
+
+The player should gradually discover that restoring every memory is not necessarily the same as saving someone.
+
+**The first five chapters ask what happened to the memories.**
+
+**The next five ask whether those memories should be restored at all.**
+
+Preserve the game's identity.
+
+Do not destroy what already works.
+
+Build the expansion carefully, test everything, and make ECHOES a complete experience.
+
+**ECHOES: THE THINGS WE CHOSE TO FORGET.**
+
+"A memory is not yours just because you can restore it."

@@ -1,0 +1,6 @@
+{
+  "name": "ECHOES: The Things We Chose to Forget",
+  "description": "A browser-native psychological sci-fi 2D puzzle-platformer built around deterministic Echo Trace playback, where your previous actions become living physical tools in the present.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
